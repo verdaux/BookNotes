@@ -1,6 +1,6 @@
 ---
 created: 2026-09-08T21:51:02+05:30
-modified: 2026-11-30T08:43:35+05:30
+modified: 2026-11-30T08:44:18+05:30
 type: Checklist
 ---
 
@@ -32,4 +32,5 @@ type: Checklist
 - [ ] Ready to combust
 - [ ] Doomscrolling nature
 - [ ] Dog in the manger 
-- [ ] Bitch in the manger 
+- [ ] Bitch in the manger
+- [ ] Getting their goat 
