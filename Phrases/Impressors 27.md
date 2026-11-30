@@ -1,6 +1,6 @@
 ---
 created: 2026-09-19T21:51:28+05:30
-modified: 2026-11-27T10:36:19+05:30
+modified: 2026-11-30T08:43:03+05:30
 type: Checklist
 ---
 
@@ -49,3 +49,4 @@ type: Checklist
 - [ ] I'm going to skip the part where I pretend I'm not interested in what you said and just say it out right. You caught  my attention.
 - [ ] I read the bio 3 times. Not because it was confusing but because I wanted to ensure I actually had something worth saying before I said it.
 - [ ] Be honest. What would actually make you respond to someone on here? I'd rather just do that.
+- [ ] My premonition wasn't without foundation.
