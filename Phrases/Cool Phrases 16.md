@@ -1,6 +1,6 @@
 ---
 created: 2026-09-08T21:51:02+05:30
-modified: 2026-11-30T08:44:18+05:30
+modified: 2026-12-01T17:05:24+05:30
 type: Checklist
 ---
 
@@ -33,4 +33,5 @@ type: Checklist
 - [ ] Doomscrolling nature
 - [ ] Dog in the manger 
 - [ ] Bitch in the manger
-- [ ] Getting their goat 
+- [ ] Getting their goat
+- [ ] Legit witchcraft 
