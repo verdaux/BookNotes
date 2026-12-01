@@ -1,6 +1,6 @@
 ---
 created: 2026-09-19T21:51:28+05:30
-modified: 2026-11-30T08:43:03+05:30
+modified: 2026-12-01T17:03:29+05:30
 type: Checklist
 ---
 
@@ -50,3 +50,4 @@ type: Checklist
 - [ ] I read the bio 3 times. Not because it was confusing but because I wanted to ensure I actually had something worth saying before I said it.
 - [ ] Be honest. What would actually make you respond to someone on here? I'd rather just do that.
 - [ ] My premonition wasn't without foundation.
+- [ ] Taylor makes music for people who think mayonnaise is spicy.
