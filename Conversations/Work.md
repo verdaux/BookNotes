@@ -1,6 +1,6 @@
 ---
 created: 2026-08-23T09:50:20+05:30
-modified: 2026-12-02T15:11:58+05:30
+modified: 2026-12-02T15:12:44+05:30
 type: Checklist
 ---
 
@@ -31,3 +31,4 @@ type: Checklist
 - [ ] I feel you are having a bad day
 - [ ] What are you most excited about?
 - [ ] What are you looking forward to these days?
+- [ ] What's one decision you made that changed your career?
