@@ -1,6 +1,6 @@
 ---
 created: 2026-09-19T21:51:28+05:30
-modified: 2026-12-02T17:03:35+05:30
+modified: 2026-12-03T13:41:20+05:30
 type: Checklist
 ---
 
@@ -52,3 +52,4 @@ type: Checklist
 - [ ] My premonition wasn't without foundation.
 - [ ] Taylor makes music for people who think mayonnaise is spicy.
 - [ ] I'm not advocating that kind of behavior 
+- [ ] If not friend, why friend shaped.
