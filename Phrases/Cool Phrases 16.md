@@ -1,6 +1,6 @@
 ---
 created: 2026-09-08T21:51:02+05:30
-modified: 2026-12-02T12:50:52+05:30
+modified: 2026-12-04T15:09:38+05:30
 type: Checklist
 ---
 
@@ -35,4 +35,5 @@ type: Checklist
 - [ ] Bitch in the manger
 - [ ] Getting their goat
 - [ ] Legit witchcraft
-- [ ] Artisanal handcrafted code 
+- [ ] Artisanal handcrafted code
+- [ ] Roti, kapda, thakaan
