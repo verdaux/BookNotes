@@ -1,6 +1,6 @@
 ---
 created: 2026-09-19T21:51:28+05:30
-modified: 2026-12-05T10:25:08+05:30
+modified: 2026-12-05T14:50:51+05:30
 type: Checklist
 ---
 
@@ -53,4 +53,5 @@ type: Checklist
 - [ ] Taylor makes music for people who think mayonnaise is spicy.
 - [ ] I'm not advocating that kind of behavior 
 - [ ] If not friend, why friend shaped.
-- [ ] P.H.A.T = pretty hot and tempting 
+- [ ] P.H.A.T = pretty hot and tempting
+- [ ] Fluency comes from immersion.
