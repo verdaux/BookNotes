@@ -1,6 +1,6 @@
 ---
 created: 2026-12-06T16:27:23+05:30
-modified: 2026-12-12T08:45:50+05:30
+modified: 2026-12-12T08:55:04+05:30
 type: Checklist
 ---
 
@@ -15,3 +15,4 @@ type: Checklist
 - [ ] You're hard to forget. I love that smile. It's distracting.
 - [ ] You make it really easy to like you. You make a great first impression.
 - [ ] You can't expect me to behave walking around like that.
+- [ ] You have more fire in you than you let people see.
