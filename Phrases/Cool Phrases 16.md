@@ -1,6 +1,6 @@
 ---
 created: 2026-09-08T21:51:02+05:30
-modified: 2026-12-12T15:55:11+05:30
+modified: 2026-12-12T17:05:18+05:30
 type: Checklist
 ---
 
@@ -43,3 +43,4 @@ type: Checklist
 - [ ] Hard recommend
 - [ ] Girlbossing in silence
 - [ ] A diva has distractions (adhd)
+- [ ] You fell into my trap 
