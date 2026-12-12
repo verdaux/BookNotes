@@ -1,6 +1,6 @@
 ---
 created: 2026-12-06T16:27:23+05:30
-modified: 2026-12-12T17:25:27+05:30
+modified: 2026-12-12T22:39:27+05:30
 type: Checklist
 ---
 
@@ -22,3 +22,4 @@ type: Checklist
 - [ ] If you keep looking at me like that I'm gonna have to start invoicing you.
 - [ ] Aapka VIP hone ka naatak khatam ho gaya ho toh ab aage badhe?
 - [ ] What time? What time can I pick you up?
+- [ ] Life is a race. So be a racist 
