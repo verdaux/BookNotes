@@ -1,6 +1,6 @@
 ---
 created: 2026-12-06T16:27:23+05:30
-modified: 2026-12-12T08:42:49+05:30
+modified: 2026-12-12T08:44:12+05:30
 type: Checklist
 ---
 
@@ -13,3 +13,4 @@ type: Checklist
 - [ ] You have to touch the world to win
 - [ ] Caste is a mechanism, a label that people use to decide how much respect to give you. Never accept it.
 - [ ] You're hard to forget. I love that smile. It's distracting.
+- [ ] You make it really easy to like you. You make a great first impression.
