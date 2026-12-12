@@ -1,6 +1,6 @@
 ---
 created: 2026-09-08T21:51:02+05:30
-modified: 2026-12-12T17:05:36+05:30
+modified: 2026-12-12T23:07:05+05:30
 type: Checklist
 ---
 
@@ -44,4 +44,5 @@ type: Checklist
 - [ ] Girlbossing in silence
 - [ ] A diva has distractions (adhd)
 - [ ] You fell into my trap
-- [ ] I like your face 
+- [ ] I like your face
+- [ ] Musical omnivore 
