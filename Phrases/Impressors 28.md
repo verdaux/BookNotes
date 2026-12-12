@@ -1,6 +1,6 @@
 ---
 created: 2026-12-06T16:27:23+05:30
-modified: 2026-12-12T15:47:47+05:30
+modified: 2026-12-12T16:10:06+05:30
 type: Checklist
 ---
 
@@ -19,3 +19,4 @@ type: Checklist
 - [ ] That outfit is dangerous
 - [ ] People can only paint you with the colors they have.
 - [ ] There's a spot I've been meaning to check out. Tell me which night works for you. I'm grabbing coffee at so this weekend. Join me. How does Friday sound?
+- [ ] If you keep looking at me like that I'm gonna have to start invoicing you.
