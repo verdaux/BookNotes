@@ -1,6 +1,6 @@
 ---
 created: 2026-09-08T21:51:02+05:30
-modified: 2026-12-06T16:28:37+05:30
+modified: 2026-12-12T08:48:34+05:30
 type: Checklist
 ---
 
@@ -40,4 +40,5 @@ type: Checklist
 - [ ] Impossible to forget
 - [ ] Deadass
 - [ ] Enormous fan 
-- [ ] Hard recommend 
+- [ ] Hard recommend
+- [ ] Girlbossing in silence 
