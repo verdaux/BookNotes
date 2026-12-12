@@ -1,6 +1,6 @@
 ---
 created: 2026-12-06T16:27:23+05:30
-modified: 2026-12-12T17:24:13+05:30
+modified: 2026-12-12T17:25:27+05:30
 type: Checklist
 ---
 
@@ -21,3 +21,4 @@ type: Checklist
 - [ ] There's a spot I've been meaning to check out. Tell me which night works for you. I'm grabbing coffee at so this weekend. Join me. How does Friday sound?
 - [ ] If you keep looking at me like that I'm gonna have to start invoicing you.
 - [ ] Aapka VIP hone ka naatak khatam ho gaya ho toh ab aage badhe?
+- [ ] What time? What time can I pick you up?
