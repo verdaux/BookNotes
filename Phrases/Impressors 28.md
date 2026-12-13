@@ -1,6 +1,6 @@
 ---
 created: 2026-12-06T16:27:23+05:30
-modified: 2026-12-13T14:59:10+05:30
+modified: 2026-12-13T15:00:05+05:30
 type: Checklist
 ---
 
@@ -28,3 +28,4 @@ type: Checklist
 - [ ] If not goddess, why goddess shaped?
 - [ ] It's okay to be wrong 
 - [ ] Your energy is much more interesting than your photos 
+- [ ] Stop being so mysterious. It makes me want to figure you out. I'm busy 
