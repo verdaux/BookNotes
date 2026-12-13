@@ -1,6 +1,6 @@
 ---
 created: 2026-12-06T16:27:23+05:30
-modified: 2026-12-13T15:07:46+05:30
+modified: 2026-12-13T15:08:24+05:30
 type: Checklist
 ---
 
@@ -35,3 +35,4 @@ type: Checklist
 - [ ] I like how effortless you make everything look
 - [ ] If you have to ask I'm not doing it right.
 - [ ] Maybe. Is it working?
+- [ ] Yes. And I'm not planning to stop
