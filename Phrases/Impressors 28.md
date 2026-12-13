@@ -1,6 +1,6 @@
 ---
 created: 2026-12-06T16:27:23+05:30
-modified: 2026-12-13T22:19:45+05:30
+modified: 2026-12-13T22:21:53+05:30
 type: Checklist
 ---
 
@@ -37,3 +37,4 @@ type: Checklist
 - [ ] Maybe. Is it working?
 - [ ] Yes. And I'm not planning to stop
 - [ ] You’re beautiful. Enough to make me lose my composure. I don’t like losing my composure.
+- [ ] Don't make me an optimist. You'll ruin my life.
