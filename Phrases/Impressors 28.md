@@ -1,6 +1,6 @@
 ---
 created: 2026-12-06T16:27:23+05:30
-modified: 2026-12-13T13:16:33+05:30
+modified: 2026-12-13T14:59:10+05:30
 type: Checklist
 ---
 
@@ -27,3 +27,4 @@ type: Checklist
 - [ ] A lady has to like herself to be turned
 - [ ] If not goddess, why goddess shaped?
 - [ ] It's okay to be wrong 
+- [ ] Your energy is much more interesting than your photos 
