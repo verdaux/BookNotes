@@ -1,6 +1,6 @@
 ---
 created: 2026-12-06T16:27:23+05:30
-modified: 2026-12-13T15:02:24+05:30
+modified: 2026-12-13T15:03:54+05:30
 type: Checklist
 ---
 
@@ -32,3 +32,4 @@ type: Checklist
 - [ ] You make everything you wear look 10 times better.
 - [ ] You've got great taste. I can tell. You just don't settle for anything
 - [ ] I'm picking up food at 8. If you're in let me know by 7
+- [ ] I like how effortless you make that look 
