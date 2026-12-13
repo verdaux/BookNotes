@@ -1,6 +1,6 @@
 ---
 created: 2026-12-06T16:27:23+05:30
-modified: 2026-12-13T15:00:05+05:30
+modified: 2026-12-13T15:00:46+05:30
 type: Checklist
 ---
 
@@ -29,3 +29,4 @@ type: Checklist
 - [ ] It's okay to be wrong 
 - [ ] Your energy is much more interesting than your photos 
 - [ ] Stop being so mysterious. It makes me want to figure you out. I'm busy 
+- [ ] You make everything you wear look 10 times better.
