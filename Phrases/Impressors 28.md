@@ -1,6 +1,6 @@
 ---
 created: 2026-12-06T16:27:23+05:30
-modified: 2026-12-13T08:38:06+05:30
+modified: 2026-12-13T08:49:20+05:30
 type: Checklist
 ---
 
@@ -24,4 +24,5 @@ type: Checklist
 - [ ] What time? What time can I pick you up?
 - [ ] Life is a race. So be a racist
 - [ ] Not every peepee time is poopoo time but every poopoo time is peepee time
-- [ ] A lady has to like herself to be turned 
+- [ ] A lady has to like herself to be turned
+- [ ] If not goddess, why goddess shaped?
