@@ -1,6 +1,6 @@
 ---
 created: 2026-12-06T16:27:23+05:30
-modified: 2026-12-15T14:19:57+05:30
+modified: 2026-12-15T14:20:22+05:30
 type: Checklist
 ---
 
@@ -39,3 +39,4 @@ type: Checklist
 - [ ] You’re beautiful. Enough to make me lose my composure. I don’t like losing my composure.
 - [ ] Don't make me an optimist. You'll ruin my life.
 - [ ] I don't talk about that casually.
+- [ ] What makes you curious about that?
