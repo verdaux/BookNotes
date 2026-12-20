@@ -1,6 +1,6 @@
 ---
 created: 2026-12-06T16:27:23+05:30
-modified: 2026-12-19T16:39:27+05:30
+modified: 2026-12-20T12:05:36+05:30
 type: Checklist
 ---
 
@@ -43,3 +43,4 @@ type: Checklist
 - [ ] I messed up? I trust how I handled it.
 - [ ] Dry your forehead. You look like a nun watching porn.
 - [ ] There's no end to what I adore in you.
+- [ ] I have been behaving all year and then you showed up.
