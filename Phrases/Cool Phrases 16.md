@@ -1,6 +1,6 @@
 ---
 created: 2026-09-08T21:51:02+05:30
-modified: 2026-12-18T13:42:43+05:30
+modified: 2026-12-20T16:42:01+05:30
 type: Checklist
 ---
 
@@ -47,4 +47,5 @@ type: Checklist
 - [ ] I like your face
 - [ ] Musical omnivore
 - [ ] Hate boner
-- [ ] Part time aachaar salesman 
+- [ ] Part time aachaar salesman
+- [ ] Stifled by domesticity 
