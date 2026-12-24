@@ -1,6 +1,6 @@
 ---
 created: 2026-09-08T21:51:02+05:30
-modified: 2026-12-20T16:42:01+05:30
+modified: 2026-12-24T21:09:14+05:30
 type: Checklist
 ---
 
@@ -48,4 +48,6 @@ type: Checklist
 - [ ] Musical omnivore
 - [ ] Hate boner
 - [ ] Part time aachaar salesman
-- [ ] Stifled by domesticity 
+- [ ] Stifled by domesticity
+- [ ] Point taken 
+- [ ] Moister then an oyster 
