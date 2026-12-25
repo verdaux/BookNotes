@@ -1,6 +1,6 @@
 ---
 created: 2026-12-06T16:27:23+05:30
-modified: 2026-12-25T13:37:53+05:30
+modified: 2026-12-25T13:39:13+05:30
 type: Checklist
 ---
 
@@ -49,3 +49,4 @@ type: Checklist
 - [ ] Her love was bringing him back to life in ways he had never imagined.
 - [ ] Mil jaaye aapka shareer. Toh kya mushroom kya paneer
 - [ ] I'm filling a complaint. You're living rent free in my head. It's cute though
+- [ ] I blame you for my dumb smile today.
