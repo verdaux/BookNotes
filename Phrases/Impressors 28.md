@@ -1,6 +1,6 @@
 ---
 created: 2026-12-06T16:27:23+05:30
-modified: 2026-12-26T11:19:00+05:30
+modified: 2026-12-26T11:25:56+05:30
 type: Checklist
 ---
 
@@ -52,3 +52,4 @@ type: Checklist
 - [ ] I blame you for my dumb smile today.
 - [ ] What type of airport person are you?
 - [ ] I wanna tell you why you are such a wonderful addition to the human race.
+- [ ] It's like being a good student as opposed to being great at taking tests /exams.
