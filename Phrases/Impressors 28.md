@@ -1,6 +1,6 @@
 ---
 created: 2026-12-06T16:27:23+05:30
-modified: 2026-12-26T14:41:43+05:30
+modified: 2026-12-26T14:42:42+05:30
 type: Checklist
 ---
 
@@ -55,3 +55,4 @@ type: Checklist
 - [ ] It's like being a good student as opposed to being great at taking tests /exams.
 - [ ] Warn me next time. I wasn't ready for that.
 - [ ] Okay. Now I need to where were you planning to go looking like that.
+- [ ] I'm gonna save this one. Don't ask why 
