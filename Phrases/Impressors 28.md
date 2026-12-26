@@ -1,6 +1,6 @@
 ---
 created: 2026-12-06T16:27:23+05:30
-modified: 2026-12-25T13:39:13+05:30
+modified: 2026-12-26T11:18:02+05:30
 type: Checklist
 ---
 
@@ -50,3 +50,4 @@ type: Checklist
 - [ ] Mil jaaye aapka shareer. Toh kya mushroom kya paneer
 - [ ] I'm filling a complaint. You're living rent free in my head. It's cute though
 - [ ] I blame you for my dumb smile today.
+- [ ] What type of airport person are you?
