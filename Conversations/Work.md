@@ -1,6 +1,6 @@
 ---
 created: 2026-08-23T09:50:20+05:30
-modified: 2026-12-02T15:13:26+05:30
+modified: 2026-12-26T11:26:33+05:30
 type: Checklist
 ---
 
@@ -33,3 +33,4 @@ type: Checklist
 - [ ] What are you looking forward to these days?
 - [ ] What's one decision you made that changed your career?
 - [ ] What's the best way to support what you do?
+- [ ] Have a mindset that everyone is rooting for you.
