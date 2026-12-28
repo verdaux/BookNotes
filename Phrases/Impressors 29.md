@@ -1,0 +1,9 @@
+---
+created: 2026-12-28T22:19:32+05:30
+modified: 2026-12-28T22:19:52+05:30
+type: Checklist
+---
+
+# Impressors 29
+
+- [ ] Buy me a drink first 
