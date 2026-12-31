@@ -1,6 +1,6 @@
 ---
 created: 2026-09-08T21:51:02+05:30
-modified: 2026-12-28T21:21:57+05:30
+modified: 2026-12-31T18:21:34+05:30
 type: Checklist
 ---
 
@@ -53,3 +53,4 @@ type: Checklist
 - [ ] Moister than an oyster
 - [ ] Parasocial relationship
 - [ ] Dickless boner
+- [ ] Wildly romantic 
